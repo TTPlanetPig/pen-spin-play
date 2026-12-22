@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#05080d">
 <title>转笔大师</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-Bmroyjeq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-agOUAxML.css">
+  <script type="module" crossorigin src="./assets/index-BC2cUESu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DALXzdHp.css">
 </head>
 <body data-screen="load">
 <canvas id="view"></canvas>
@@ -18,21 +18,34 @@
   <div id="bar"><i id="fill"></i></div>
   <div id="score">0</div>
   <div id="lives" aria-hidden="true"></div>
+  <button id="skip" type="button">跳过</button>
   <button id="pause" type="button" aria-label="暂停"></button>
   <div id="combo"><b id="count">0</b><span>连击</span></div>
 </div>
-<div id="say"><div id="grade"></div><div id="move"></div></div>
+<div id="grade"></div>
 <div id="hint"></div>
+<div id="move"></div>
+<div id="coach" aria-hidden="true"><i></i></div>
 
 <section id="title" class="page">
   <h1>转笔大师</h1>
   <p class="sub">踩准节拍，笔就不会停</p>
   <div class="grow"></div>
   <p id="record"></p>
-  <div id="modes" class="tabs" role="group" aria-label="玩法"></div>
+  <div id="picks">
+    <div id="modes" class="tabs" role="group" aria-label="玩法"></div>
+    <div id="levels" class="tabs" role="group" aria-label="难度"></div>
+  </div>
   <p id="mode-about"></p>
   <button id="start" class="main" type="button">开始</button>
-  <div class="row four"><button id="sound" type="button">声音：开</button><button id="board-open" type="button">排行榜</button><button id="album-open" type="button">收藏</button><button id="info" type="button">关于</button></div>
+  <div id="tools"><button id="learn-open" type="button">教学</button><button id="board-open" type="button">排行榜</button><button id="album-open" type="button">收藏</button><button id="sound" type="button">声音：开</button><button id="info" type="button">关于</button></div>
+</section>
+
+<section id="learn" class="page veil">
+  <h2 id="learn-title">教学</h2>
+  <div id="lessons"></div>
+  <button id="learn-next" class="main" type="button"></button>
+  <div class="row"><button id="learn-play" type="button">直接开始玩</button><button id="learn-close" type="button">回标题</button></div>
 </section>
 
 <section id="paused" class="page veil">

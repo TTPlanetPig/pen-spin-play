@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#05080d">
 <title>转笔大师</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BC2cUESu.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DALXzdHp.css">
+  <script type="module" crossorigin src="./assets/index-B6shVZUT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DHGcIBT4.css">
 </head>
 <body data-screen="load">
 <canvas id="view"></canvas>
@@ -34,11 +34,22 @@
   <p id="record"></p>
   <div id="picks">
     <div id="modes" class="tabs" role="group" aria-label="玩法"></div>
-    <div id="levels" class="tabs" role="group" aria-label="难度"></div>
+    <button id="song-card" type="button"><b id="song-name"></b><span id="song-level"></span><em>换歌</em></button>
   </div>
   <p id="mode-about"></p>
   <button id="start" class="main" type="button">开始</button>
   <div id="tools"><button id="learn-open" type="button">教学</button><button id="board-open" type="button">排行榜</button><button id="album-open" type="button">收藏</button><button id="sound" type="button">声音：开</button><button id="info" type="button">关于</button></div>
+</section>
+
+<section id="songs" class="page veil">
+  <h2>选歌</h2>
+  <div id="song-list" role="group" aria-label="曲子"></div>
+  <div id="wild"><button id="wild-back" type="button">上一首</button><button id="wild-next" type="button">换首新歌</button></div>
+  <div id="levels" class="tabs" role="group" aria-label="难度"></div>
+  <p id="level-about"></p>
+  <p id="song-best"></p>
+  <button id="song-start" class="main" type="button">开始</button>
+  <button id="songs-close" type="button">回标题</button>
 </section>
 
 <section id="learn" class="page veil">
@@ -58,6 +69,7 @@
   <div id="rank"></div>
   <p id="praise"></p>
   <div id="total"></div>
+  <p id="what"></p>
   <p id="fresh"></p>
   <dl id="facts"></dl>
   <p id="tuned"></p>
@@ -96,7 +108,8 @@
 <section id="about" class="page veil">
   <h2>关于</h2>
   <div class="text">
-    <p>《转笔大师》里的曲子《指间》和全部声音都是原创，由程序实时演奏。</p>
+    <p>《转笔大师》里的三首曲子《晚自习》《指间》《下课铃》和全部声音都是原创，由程序实时演奏。</p>
+    <p>「现写」的歌和每日一转的歌由游戏里的作曲程序写成，编号一样，人人听到的就一样。</p>
     <h3>素材来源</h3>
     <p>手的模型和转笔动作改编自 Pen Spinning Motion Library © 2026 二一的笔记@21makes.com，按 CC BY 4.0 许可使用。</p>
     <p>改动：精简了手的模型和贴图，重新剪接动作并配合节拍变速，笔重新制作。原作者与本游戏无关，也没有为它背书。</p>

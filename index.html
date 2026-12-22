@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#05080d">
+<title>转笔大师</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-BJyHnHfu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cw9S8vVT.css">
+</head>
+<body data-screen="load">
+<canvas id="view"></canvas>
+<div id="floor"></div>
+
+<div id="hud">
+  <div id="bar"><i id="fill"></i></div>
+  <div id="score">0</div>
+  <div id="lives" aria-hidden="true"></div>
+  <button id="pause" type="button" aria-label="暂停"></button>
+  <div id="combo"><b id="count">0</b><span>连击</span></div>
+</div>
+<div id="say"><div id="grade"></div><div id="move"></div></div>
+<div id="hint"></div>
+
+<section id="title" class="page">
+  <h1>转笔大师</h1>
+  <p class="sub">踩准节拍，笔就不会停</p>
+  <div class="grow"></div>
+  <p id="record"></p>
+  <div id="modes" class="tabs" role="group" aria-label="玩法"></div>
+  <p id="mode-about"></p>
+  <button id="start" class="main" type="button">开始</button>
+  <div class="row four"><button id="sound" type="button">声音：开</button><button id="board-open" type="button">排行榜</button><button id="album-open" type="button">收藏</button><button id="info" type="button">关于</button></div>
+</section>
+
+<section id="paused" class="page veil">
+  <h2>暂停中</h2>
+  <button id="resume" class="main" type="button">继续</button>
+  <div class="row"><button id="again" type="button">重新开始</button><button id="quit" type="button">回标题</button></div>
+</section>
+
+<section id="result" class="page veil">
+  <div id="rank"></div>
+  <p id="praise"></p>
+  <div id="total"></div>
+  <p id="fresh"></p>
+  <dl id="facts"></dl>
+  <p id="tuned"></p>
+  <button id="place" type="button">看排行榜</button>
+  <button id="retry" class="main" type="button">再来一局</button>
+  <div class="row"><button id="keep" type="button" hidden></button><button id="home" type="button">回标题</button></div>
+  <p id="keep-note"></p>
+</section>
+
+<section id="board" class="page veil">
+  <h2>排行榜</h2>
+  <div id="board-tabs" class="tabs" role="group" aria-label="榜单"></div>
+  <p id="board-rule"></p>
+  <ol id="board-list"></ol>
+  <p id="board-mine" role="status"></p>
+  <button id="board-retry" type="button" hidden></button>
+  <button id="board-close" class="main" type="button">返回</button>
+</section>
+
+<section id="album" class="page veil">
+  <h2>收藏</h2>
+  <p id="takes-none">还没有收藏。打完一局，可以把最长的一段连击存下来，随时回看。</p>
+  <p id="takes-full" hidden>存满 12 段了，先点开一段删掉</p>
+  <div id="takes"></div>
+  <button id="album-close" class="main" type="button">返回</button>
+</section>
+
+<section id="replay">
+  <header><button id="replay-back" type="button" aria-label="返回"></button><span><b id="replay-name"></b><small id="replay-combo"></small></span></header>
+  <footer>
+    <input id="replay-seek" type="range" min="0" max="1000" value="0" aria-label="进度">
+    <div><button id="replay-play" type="button" aria-label="播放"></button><button id="replay-speed" type="button">原速</button><button id="replay-view" type="button">视角 正面</button><button id="replay-drop" type="button">删除</button></div>
+  </footer>
+</section>
+
+<section id="about" class="page veil">
+  <h2>关于</h2>
+  <div class="text">
+    <p>《转笔大师》里的曲子《指间》和全部声音都是原创，由程序实时演奏。</p>
+    <h3>素材来源</h3>
+    <p>手的模型和转笔动作改编自 Pen Spinning Motion Library © 2026 二一的笔记@21makes.com，按 CC BY 4.0 许可使用。</p>
+    <p>改动：精简了手的模型和贴图，重新剪接动作并配合节拍变速，笔重新制作。原作者与本游戏无关，也没有为它背书。</p>
+    <p>许可全文：creativecommons.org/licenses/by/4.0<br>原始素材：github.com/leonlin21/pen-spinning</p>
+    <h3>开源软件</h3>
+    <p>Three.js © Three.js Authors，MIT 许可。</p>
+  </div>
+  <button id="close" class="main" type="button">返回</button>
+</section>
+</body>
+</html>
